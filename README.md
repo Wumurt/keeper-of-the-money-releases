@@ -34,9 +34,6 @@
 
 В центре главного экрана — общий остаток. Кольцо показывает доли категорий и при прокрутке сворачивается в цветную полоску. Выберите день, неделю, месяц, год или свои даты, отметьте нужные счета и переключитесь к операциям за тот же период.
 
-<details>
-<summary>Сводка при прокрутке, календарь и выбор счетов</summary>
-
 <p align="center">
   <a href="screenshots/home-categories.png"><img src="screenshots/home-categories.png" width="226" alt="Доли категорий цветной полоской над списком"></a>
   <a href="screenshots/period.png"><img src="screenshots/period.png" width="226" alt="Календарь произвольного периода"></a>
@@ -49,14 +46,9 @@
   <a href="screenshots/home-light.png"><img src="screenshots/home-light.png" width="226" alt="Сводка в светлой теме"></a>
 </p>
 
-</details>
-
 ## Ввод и поиск операций
 
 Введите сумму на калькуляторе и выберите категорию. Для операции можно указать счёт, дату, исходную валюту, комментарий и теги. Ленту можно сортировать по дате или сумме и уточнять фильтрами.
-
-<details>
-<summary>Калькулятор, фильтры и валютная операция</summary>
 
 <p align="center">
   <a href="screenshots/quick-add.png"><img src="screenshots/quick-add.png" width="226" alt="Быстрый ввод расхода с калькулятором"></a>
@@ -64,14 +56,9 @@
   <a href="screenshots/operation-currency.png"><img src="screenshots/operation-currency.png" width="226" alt="Детали операции с исходной суммой в евро"></a>
 </p>
 
-</details>
-
 ## Счета, валюты и аналитика
 
 Ведите карты, наличные и накопления в разных валютах. Счета можно исключать из общей суммы или убирать в архив. В переводе между валютами доступны курс и сумма зачисления. Аналитика сравнивает периоды и показывает доли категорий, средние и крупные операции.
-
-<details>
-<summary>Остатки, перевод, отчёт по расходам и курсы</summary>
 
 <p align="center">
   <a href="screenshots/accounts.png"><img src="screenshots/accounts.png" width="226" alt="Счета с остатками в рублях и евро"></a>
@@ -89,14 +76,9 @@
   <a href="screenshots/analytics-tags.png"><img src="screenshots/analytics-tags.png" width="226" alt="Фильтры аналитики по категориям и тегам"></a>
 </p>
 
-</details>
-
 ## Категории и автоматизация
 
 Назначайте категории и теги, ставьте месячные лимиты расходов. Запланируйте повторяющиеся переводы, доходы и расходы с автоматической записью или с подтверждением. Напоминания можно настроить на определённое время и дни недели.
-
-<details>
-<summary>Лимиты, теги, регулярные платежи и напоминания</summary>
 
 <p align="center">
   <a href="screenshots/categories.png"><img src="screenshots/categories.png" width="226" alt="Категории расходов с месячным лимитом"></a>
@@ -109,14 +91,9 @@
   <a href="screenshots/reminders.png"><img src="screenshots/reminders.png" width="226" alt="Напоминания по времени и дням недели"></a>
 </p>
 
-</details>
-
 ## Семья, синхронизация и защита
 
 Учитывайте деньги офлайн на одном устройстве или подключите собственный сервер для синхронизации. Приглашайте близких и настраивайте доступ к каждому счёту. На Android вход можно защитить PIN-кодом и биометрией.
-
-<details>
-<summary>Синхронизация, участники семьи и блокировка</summary>
 
 <p align="center">
   <a href="screenshots/sync.png"><img src="screenshots/sync.png" width="226" alt="Состояние синхронизации с тестовым сервером"></a>
@@ -128,14 +105,9 @@
   <a href="screenshots/lock.png"><img src="screenshots/lock.png" width="226" alt="Экран ввода PIN-кода Keeper"></a>
 </p>
 
-</details>
-
 ## Данные, интерфейс и обновления
 
 Импортируйте бэкап старого приложения в формате `.mmbackup` или полный бэкап Keeper в JSON. Для отчётов по операциям доступны Excel, PDF и CSV. В настройках можно выбрать тему, масштаб и расположение навигации, а также начало недели и финансового месяца.
-
-<details>
-<summary>Импорт, экспорт, внешний вид и GitHub-обновления</summary>
 
 <p align="center">
   <a href="screenshots/import.png"><img src="screenshots/import.png" width="226" alt="Предпросмотр импорта демобэкапа"></a>
@@ -147,8 +119,6 @@
   <a href="screenshots/advanced.png"><img src="screenshots/advanced.png" width="226" alt="Первый день недели, финансовый месяц и настройки учёта"></a>
   <a href="screenshots/updates.png"><img src="screenshots/updates.png" width="226" alt="Настройка источника обновлений GitHub"></a>
 </p>
-
-</details>
 
 ### На Android
 
